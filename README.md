@@ -1,17 +1,27 @@
-# Har Har Mahadev — Kailash Rudra Engine in Python
+# Har Har Mahadev
 
-A Python creative-coding visualization of **Lord Shiva (Mahadev)** built with Pygame, NumPy, and Pillow — combining a **Holographic Kailash Cyber-Terminal**, **20,000 Sobel stardust particles**, Damru double-vortex assembly, molten Trinetra (Third Eye) ignition, and crackling Trishul lightning.
+> Kailash Rudra Engine — Holographic Cyber-Terminal, `20,000` cosmic particles, molten Trinetra & Trishul lightning in pure Python.
 
-Created by **[@shubham_bramhane16](https://www.instagram.com/shubham_bramhane16/)**.
+![Python](https://img.shields.io/badge/Python-3.15-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pygame-CE](https://img.shields.io/badge/Pygame--CE-2.5.8-00D4FF?style=flat-square)
+[![Instagram](https://img.shields.io/badge/Instagram-%40shubham__bramhane16-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/shubham_bramhane16/)
 
 ---
 
 ## Highlights
 
-- **20,000 Cosmic Stardust Particles** extracted from [`mahadev_ref.png`](mahadev_ref.png) using Sobel edge + luminance weighting, with automatic Third Eye centroid detection
-- **Holographic Kailash Cyber-Terminal**: Syntax-highlighted live typing launcher with animated progress bars that shatters into glowing vibhuti sparks
-- **Damru Double-Vortex & Trinetra Awakening**: Particles spiral into place behind a rotating sacred mandala, followed by expanding Damru shockwave rings, molten Trinetra fire, rising embers, and Trishul lightning bolts
-- **2K Reel Studio & Cover Generator** (`reel_export.py`): Exports native `1440x2560` @ `60 FPS` H.264 video with the **Tools Behind This Reel** outro card and grid-safe cover banner
+- **20,000 Cosmic Stardust Particles** extracted from [`mahadev_ref.png`](mahadev_ref.png) with Sobel edge weighting & automatic Third Eye centroid detection
+- **Holographic Kailash Cyber-Terminal**: Live typing HUD launcher with progress bars that shatters into glowing vibhuti sparks
+- **Damru Double-Vortex & Trinetra Awakening**: Particles spiral behind a rotating sacred mandala, followed by Damru shockwave rings, molten fire embers, and crackling Trishul lightning
+- **2K Reel Studio & Cover Generator**: Exports native `1440x2560` @ `60 FPS` H.264 video with the **Tools Behind This Reel** outro card and grid-safe cover banner
+
+---
+
+## Tech Stack
+
+- **Language:** Python 3.15
+- **Graphics & Math:** `pygame-ce`, `numpy`, `Pillow`
+- **Video Export *(optional)*:** `imageio-ffmpeg` (FFmpeg H.264 High)
 
 ---
 
@@ -23,17 +33,16 @@ cd mahadev-shiva
 pip install pygame-ce numpy pillow
 ```
 
-### Run Live Interactive Preview
+### Run Live Preview
 
 ```bash
 python mahadev_shiva.py
 ```
 
-### Export 2K @ 60 FPS MP4 & Cover *(optional)*
-
-Requires `imageio-ffmpeg` (`pip install imageio-ffmpeg`) or `ffmpeg` on `PATH`:
+### Export Video *(Optional)*
 
 ```bash
+pip install imageio-ffmpeg
 python reel_export.py --export mahadev_shiva_2k.mp4
 python reel_export.py --cover mahadev_cover.png
 ```
@@ -57,3 +66,9 @@ python reel_export.py --cover mahadev_cover.png
 | [`mahadev_shiva.py`](mahadev_shiva.py) | Core Kailash Rudra particle engine, cyber-terminal, and live desktop preview |
 | [`reel_export.py`](reel_export.py) | Native `1440x2560` @ `60 FPS` MP4 exporter, outro stack card, and grid cover generator |
 | [`mahadev_ref.png`](mahadev_ref.png) | High-contrast cosmic Lord Shiva reference portrait for particle extraction |
+
+---
+
+## Connect
+
+Built by **Shubham Bramhane** — follow **[@shubham_bramhane16](https://www.instagram.com/shubham_bramhane16/)** on Instagram for more Python creative coding & 3D particle reels.
