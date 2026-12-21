@@ -134,7 +134,7 @@ class KailashOutroCard:
         cta_txt = self.font_cta.render('Comment "MAHADEV" for Free Code  ·  Save & Share', True, (255, 242, 210))
         self._cta_surf.blit(cta_txt, ((self.row_w - cta_txt.get_width()) // 2, 8 + (86 - cta_txt.get_height()) // 2))
 
-        handle_txt = self.font_handle.render("@shubham_bramhane16", True, (150, 178, 212))
+        handle_txt = self.font_handle.render("@shubham.devlog", True, (150, 178, 212))
         self._cta_surf.blit(handle_txt, ((self.row_w - handle_txt.get_width()) // 2, 114))
 
         self._work = pygame.Surface((self.card_w, self.card_h))
@@ -253,7 +253,7 @@ def generate_cover(out_path: Path, engine: ms.MahadevEngine | None = None, check
     draw.text((REEL_W // 2, cy0 + ch // 2), cta_text, font=font_cta, fill=(246, 249, 255, 255), anchor="mm")
 
     # Handle below pill
-    draw.text((REEL_W // 2, 1938), "@shubham_bramhane16", font=font_handle, fill=(148, 174, 206, 255), anchor="mm")
+    draw.text((REEL_W // 2, 1938), "@shubham.devlog", font=font_handle, fill=(148, 174, 206, 255), anchor="mm")
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     cover.convert("RGB").save(out_path, "PNG", optimize=True)
